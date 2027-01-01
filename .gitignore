@@ -1,0 +1,35 @@
+# Environment & secrets (NEVER commit!)
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Virtual environments & stray local packages
+.venv/
+venv/
+env/
+Lib/
+Scripts/
+share/
+
+# Runtime / generated data
+downloades/
+downloads/
+vector_db/
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.webm
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.github/modernize/

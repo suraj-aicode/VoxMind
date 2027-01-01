@@ -1,0 +1,32 @@
+# AI Meeting Assistant (Python 3.10 - 3.12 recommended)
+# System tools (not installable from this file): FFmpeg, and Deno for yt-dlp
+
+# UI
+streamlit>=1.50,<2.0
+
+# Audio download (keep current: YouTube changes often)
+yt-dlp[default]>=2026.12.12
+pydub>=0.25.1
+imageio-ffmpeg>=0.6
+
+# Local transcription and Hindi-to-English translation
+openai-whisper==20250625
+torch>=2.4
+
+# LLM orchestration (LangChain LCEL + Mistral)
+langchain>=1.0,<2.0
+langchain-core>=1.0,<2.0
+langchain-mistralai>=1.0,<2.0
+langchain-text-splitters>=1.0,<2.0
+
+# RAG: vector store and embeddings
+langchain-chroma>=1.0,<2.0
+chromadb>=1.3,<2.0
+langchain-huggingface>=1.0,<2.0
+sentence-transformers>=5.0,<7.0
+
+# PDF export (TXT export needs no package)
+fpdf2>=2.8,<3.0
+
+# Loads MISTRAL_API_KEY from .env
+python-dotenv>=1.0,<2.0
