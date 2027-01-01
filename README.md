@@ -1,4 +1,14 @@
-# 🎬 AI Video Assistant
+---
+title: VoxMind
+emoji: 🎬
+colorFrom: purple
+colorTo: indigo
+sdk: gradio
+app_file: gradio_app.py
+pinned: false
+---
+
+# 🎬 AI Video Assistant (VoxMind)
 
 An AI-powered meeting and video intelligence app that takes a **YouTube URL** or **local audio/video file**, transcribes it locally with **Whisper**, analyzes it in a single structured **Gemini** call (title, summary, action items, key decisions, and open questions), and lets you **chat with the transcript** using a local **Chroma** RAG pipeline.
 

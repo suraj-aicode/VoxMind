@@ -1,4 +1,6 @@
 # UI
+gradio>=5.0
+spaces
 streamlit>=1.50,<2.0
 
 # Audio download & processing
